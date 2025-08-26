@@ -1,0 +1,6 @@
+code,name,serial,location,status,nextMaint,notes
+M-001,Máquina de diálisis Fresenius 5008,FD-2025-0001,Bodega Central,DISPONIBLE,2025-11-15,"Nueva, sin uso"
+M-002,Máquina de diálisis Fresenius 5008,FD-2025-0002,Clínica Santa María,EN USO,2025-09-10,
+M-003,Máquina de diálisis Nipro Surdial DX,NDX-2024-0108,Clínica Alemana,EN REPARACIÓN,2025-10-01,"Fuga menor, en evaluación"
+M-004,Ósmosis inversa portátil,OSM-2023-201,Bodega Norte,DISPONIBLE,2026-01-05,Equipo portable
+M-005,Bomba de infusión,BI-2024-771,Bodega Central,BAJA,,Equipo dado de baja 2024
